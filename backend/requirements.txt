@@ -1,0 +1,25 @@
+fastapi
+uvicorn[standard]
+python-dotenv
+python-multipart
+openai
+langfuse
+pymupdf
+pdf2image
+pillow
+httpx
+pydantic
+
+# Google APIs
+google-auth
+google-auth-oauthlib
+google-api-python-client
+
+# Neo4j Knowledge Graph
+neo4j
+
+# NLP / NER
+spacy
+
+# Background Tasks
+apscheduler
